@@ -1,0 +1,46 @@
+[
+  {
+    "user_id": "admin_1",
+    "username": "admin",
+    "password": "admin123",
+    "role": "Admin",
+    "name": "System Administrator"
+  },
+  {
+    "user_id": "u_1793890365387_06b034",
+    "username": "teacher1",
+    "password": "123",
+    "role": "Teacher",
+    "name": "ram"
+  },
+  {
+    "user_id": "u_1793890384532_ef7d3c",
+    "username": "student1",
+    "password": "123",
+    "role": "Student",
+    "name": "sandeep",
+    "assigned_teacher_id": "u_1793890365387_06b034"
+  },
+  {
+    "user_id": "u_1793890437275_892975",
+    "username": "student2",
+    "password": "123",
+    "role": "Student",
+    "name": "sudheer",
+    "assigned_teacher_id": "u_1793892201899_15e46c"
+  },
+  {
+    "user_id": "u_1793892191649_0e0641",
+    "username": "student12",
+    "password": "123",
+    "role": "Student",
+    "name": "2"
+  },
+  {
+    "user_id": "u_1793892201899_15e46c",
+    "username": "teacher2",
+    "password": "123",
+    "role": "Teacher",
+    "name": "2"
+  }
+]

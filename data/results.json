@@ -1,0 +1,639 @@
+[
+  {
+    "student_id": "student_1",
+    "student_name": "Alex Mercer",
+    "quiz_id": "quiz_1793724066700",
+    "quiz_title": "sql_grand_test",
+    "subject": "sql",
+    "total_questions": 1,
+    "correct_count": 0,
+    "incorrect_count": 1,
+    "total_marks": 0,
+    "percentage": 0.0,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "Which ALTER TABLE statement is used to permanently remove a column from an existing table?",
+        "options": {
+          "A": "ALTER TABLE table_name MODIFY column_name datatype;",
+          "B": "ALTER TABLE table_name CHANGE old_name new_name datatype;",
+          "C": "ALTER TABLE table_name ADD COLUMN column_name datatype;",
+          "D": "ALTER TABLE table_name DROP COLUMN column_name;"
+        },
+        "student_answer": "C",
+        "correct_answer": "D",
+        "is_correct": false,
+        "explanation": "The DROP COLUMN clause of the ALTER TABLE command deletes a column from a table. MODIFY changes a column's definition, CHANGE renames a column, and ADD COLUMN adds a new column. The document (Page 37) explicitly lists \"ALTER TABLE table_name DROP COLUMN column_name;\" as the syntax for removing a column.",
+        "topic": "ALTER TABLE \u2013 Modifying Table Structure"
+      }
+    ],
+    "result_id": "res_1793724108353",
+    "timestamp": "2026-11-03 22:11:48"
+  },
+  {
+    "student_id": "student_1",
+    "student_name": "Alex Mercer",
+    "quiz_id": "quiz_1793724927360",
+    "quiz_title": "sql_grand_test",
+    "subject": "sql",
+    "total_questions": 10,
+    "correct_count": 10,
+    "incorrect_count": 0,
+    "total_marks": 10,
+    "percentage": 100.0,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "Which SQL datatype can store only non\u2011negative values from 0 to 255?",
+        "options": {
+          "A": "TINYINT",
+          "B": "TINYINT UNSIGNED",
+          "C": "SMALLINT",
+          "D": "INT"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "The document lists TINYINT UNSIGNED as having a range of 0 to 255, whereas signed TINYINT ranges from -128 to 127.",
+        "topic": "SQL Datatypes"
+      },
+      {
+        "question_id": 2,
+        "question": "Which command removes a database only if it exists?",
+        "options": {
+          "A": "DROP DATABASE db_name;",
+          "B": "CREATE DATABASE db_name;",
+          "C": "DROP DATABASE IF EXISTS db_name;",
+          "D": "SHOW DATABASES;"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 12 shows the syntax \"DROP DATABASE IF EXISTS db_name;\" which drops the database only when it exists.",
+        "topic": "Database Related Queries"
+      },
+      {
+        "question_id": 3,
+        "question": "What does the ON DELETE CASCADE option do for a foreign key?",
+        "options": {
+          "A": "Prevents deletion of parent rows",
+          "B": "Deletes child rows when the parent row is deleted",
+          "C": "Updates child rows when the parent row is updated",
+          "D": "Sets the child foreign key to NULL on parent deletion"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 36 explains that ON DELETE CASCADE deletes the referencing rows in the child table when the referenced parent row is deleted.",
+        "topic": "Foreign Key Constraints"
+      },
+      {
+        "question_id": 4,
+        "question": "Which clause is used to filter groups after an aggregation?",
+        "options": {
+          "A": "WHERE",
+          "B": "HAVING",
+          "C": "ON",
+          "D": "GROUP BY"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "The HAVING clause applies conditions after grouping, as described on pages 31 and 33.",
+        "topic": "Group By and Having Clauses"
+      },
+      {
+        "question_id": 5,
+        "question": "Which join returns all rows from the left table and matching rows from the right table?",
+        "options": {
+          "A": "INNER JOIN",
+          "B": "LEFT JOIN",
+          "C": "RIGHT JOIN",
+          "D": "FULL JOIN"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 45 defines LEFT JOIN as returning all records from the left table and the matched records from the right table.",
+        "topic": "Types of Joins"
+      },
+      {
+        "question_id": 6,
+        "question": "Which SQL command is part of DCL?",
+        "options": {
+          "A": "SELECT",
+          "B": "INSERT",
+          "C": "GRANT",
+          "D": "UPDATE"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 11 lists DCL (Data Control Language) commands as GRANT and REVOKE.",
+        "topic": "SQL Command Categories"
+      },
+      {
+        "question_id": 7,
+        "question": "Which operator is used to select rows where a column value lies between 10 and 20 inclusive?",
+        "options": {
+          "A": "IN",
+          "B": "BETWEEN",
+          "C": "LIKE",
+          "D": "="
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 26 lists BETWEEN as an operator that selects values within a given range.",
+        "topic": "WHERE Clause Operators"
+      },
+      {
+        "question_id": 8,
+        "question": "Which ALTER TABLE clause changes a column's datatype?",
+        "options": {
+          "A": "ADD COLUMN",
+          "B": "DROP COLUMN",
+          "C": "MODIFY",
+          "D": "RENAME TO"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 38 shows the syntax \"ALTER TABLE table_name MODIFY col_name new_datatype new_constraint;\" for changing a column's datatype.",
+        "topic": "Altering Table Structure"
+      },
+      {
+        "question_id": 9,
+        "question": "What does the UNION operator do?",
+        "options": {
+          "A": "Combine result sets and keep duplicates",
+          "B": "Combine result sets and remove duplicates",
+          "C": "Intersect result sets",
+          "D": "Subtract one result set from another"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 54 describes UNION as combining the result\u2011sets of two or more SELECT statements and returning UNIQUE records.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 10,
+        "question": "Which clause limits the number of rows returned by a query?",
+        "options": {
+          "A": "ORDER BY",
+          "B": "LIMIT",
+          "C": "GROUP BY",
+          "D": "HAVING"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 27 defines the LIMIT clause as setting an upper limit on the number of rows returned.",
+        "topic": "Result Set Limiting"
+      }
+    ],
+    "result_id": "res_1793725025573",
+    "timestamp": "2026-11-03 22:27:05"
+  },
+  {
+    "student_id": "student_1",
+    "student_name": "Alex Mercer",
+    "quiz_id": "quiz_1793782581330",
+    "quiz_title": "ere",
+    "subject": "ee",
+    "total_questions": 10,
+    "correct_count": 6,
+    "incorrect_count": 4,
+    "total_marks": 6,
+    "percentage": 60.0,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "Which category of SQL commands includes CREATE, ALTER, and DROP statements?",
+        "options": {
+          "A": "Data Manipulation Language (DML)",
+          "B": "Data Control Language (DCL)",
+          "C": "Data Query Language (DQL)",
+          "D": "Data Definition Language (DDL)"
+        },
+        "student_answer": "C",
+        "correct_answer": "D",
+        "is_correct": false,
+        "explanation": "The document lists DDL (Data Definition Language) as containing create, alter, rename, truncate & drop commands.",
+        "topic": "SQL Command Types"
+      },
+      {
+        "question_id": 2,
+        "question": "Which datatype definition allows values from 0 to 255 in MySQL?",
+        "options": {
+          "A": "TINYINT",
+          "B": "SMALLINT",
+          "C": "TINYINT UNSIGNED",
+          "D": "BIGINT"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 10 shows TINYINT UNSIGNED having a range of 0 to 255, whereas signed TINYINT ranges from -128 to 127.",
+        "topic": "SQL Datatypes"
+      },
+      {
+        "question_id": 3,
+        "question": "Which clause is used to apply a condition after rows have been grouped?",
+        "options": {
+          "A": "WHERE",
+          "B": "GROUP BY",
+          "C": "HAVING",
+          "D": "ORDER BY"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 31 describes the HAVING clause as similar to WHERE but applied after grouping.",
+        "topic": "SQL Clauses"
+      },
+      {
+        "question_id": 4,
+        "question": "Which type of join returns all records from the left table and the matching records from the right table?",
+        "options": {
+          "A": "INNER JOIN",
+          "B": "LEFT JOIN",
+          "C": "RIGHT JOIN",
+          "D": "FULL JOIN"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Page 45 defines LEFT JOIN as returning all records from the left table and the matched records from the right table.",
+        "topic": "Joins"
+      },
+      {
+        "question_id": 5,
+        "question": "What happens when a foreign key is defined with ON DELETE CASCADE?",
+        "options": {
+          "A": "The delete operation is prevented if child rows exist",
+          "B": "Child rows are automatically deleted when the parent row is deleted",
+          "C": "Child foreign key values are set to NULL",
+          "D": "Child rows are updated to match the new parent key"
+        },
+        "student_answer": "A",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Page 36 explains that ON DELETE CASCADE deletes referencing rows in the child table when the referenced parent row is deleted.",
+        "topic": "Foreign Key Constraints"
+      },
+      {
+        "question_id": 6,
+        "question": "Which SQL command removes all rows from a table but keeps the table definition intact?",
+        "options": {
+          "A": "DROP TABLE",
+          "B": "DELETE FROM",
+          "C": "TRUNCATE TABLE",
+          "D": "ALTER TABLE"
+        },
+        "student_answer": "A",
+        "correct_answer": "C",
+        "is_correct": false,
+        "explanation": "Page 40 shows the syntax TRUNCATE TABLE table_name; which deletes a table's data while preserving its schema.",
+        "topic": "Data Manipulation"
+      },
+      {
+        "question_id": 7,
+        "question": "Which set operation combines the results of two SELECT statements and eliminates duplicate rows?",
+        "options": {
+          "A": "UNION ALL",
+          "B": "INTERSECT",
+          "C": "UNION",
+          "D": "EXCEPT"
+        },
+        "student_answer": "B",
+        "correct_answer": "C",
+        "is_correct": false,
+        "explanation": "Page 54 describes UNION as combining result\u2011sets of two SELECT statements and giving UNIQUE records.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 8,
+        "question": "Which constraint guarantees that a column\u2019s values are unique and cannot be NULL?",
+        "options": {
+          "A": "UNIQUE",
+          "B": "NOT NULL",
+          "C": "PRIMARY KEY",
+          "D": "FOREIGN KEY"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 18 states that a PRIMARY KEY makes a column unique and not null, and there can be only one per table.",
+        "topic": "Constraints"
+      },
+      {
+        "question_id": 9,
+        "question": "Which clause limits the maximum number of rows returned by a SELECT query?",
+        "options": {
+          "A": "WHERE",
+          "B": "ORDER BY",
+          "C": "LIMIT",
+          "D": "HAVING"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 27 defines the LIMIT clause as setting an upper limit on the number of rows returned.",
+        "topic": "Result Limiting"
+      },
+      {
+        "question_id": 10,
+        "question": "In a query that finds students scoring above the class average, which part of the statement calculates the average?",
+        "options": {
+          "A": "The outer SELECT",
+          "B": "The WHERE clause",
+          "C": "The subquery (inner SELECT)",
+          "D": "The GROUP BY clause"
+        },
+        "student_answer": "C",
+        "correct_answer": "C",
+        "is_correct": true,
+        "explanation": "Page 56 outlines a two\u2011step process where step\u202f1 finds the class average (the subquery) and step\u202f2 selects students with marks greater than that average.",
+        "topic": "Subqueries"
+      }
+    ],
+    "result_id": "res_1793782630361",
+    "timestamp": "2026-11-04 14:27:10"
+  },
+  {
+    "student_id": "student_1",
+    "student_name": "Alex Mercer",
+    "quiz_id": "quiz_demo_1",
+    "quiz_title": "Database Normalization Essentials",
+    "subject": "DBMS",
+    "total_questions": 2,
+    "correct_count": 1,
+    "incorrect_count": 1,
+    "total_marks": 1,
+    "percentage": 50.0,
+    "time_expired": false,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "What is normalization in DBMS?",
+        "options": {
+          "A": "Increasing data redundancy",
+          "B": "Reducing data redundancy",
+          "C": "Increasing storage overhead",
+          "D": "Removing primary keys"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "Normalization is the process of organizing database tables to reduce redundancy and improve data integrity.",
+        "topic": "Normalization"
+      },
+      {
+        "question_id": 2,
+        "question": "Which normal form deals with removing partial functional dependencies?",
+        "options": {
+          "A": "First Normal Form (1NF)",
+          "B": "Second Normal Form (2NF)",
+          "C": "Third Normal Form (3NF)",
+          "D": "Boyce-Codd Normal Form (BCNF)"
+        },
+        "student_answer": "C",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "2NF requires the table to be in 1NF and all non-key attributes to be fully functionally dependent on the primary key, eliminating partial dependency.",
+        "topic": "Normal Forms"
+      }
+    ],
+    "result_id": "res_1793889033056",
+    "timestamp": "2026-11-05 20:00:33"
+  },
+  {
+    "student_id": "u_1793891446540_33accb",
+    "student_name": "Student Single",
+    "quiz_id": "q1_957775",
+    "quiz_title": "Exam 1",
+    "subject": "Math",
+    "total_questions": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "total_marks": 1,
+    "percentage": 100.0,
+    "time_expired": false,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "2+2?",
+        "options": {
+          "A": "4",
+          "B": "5"
+        },
+        "student_answer": "A",
+        "correct_answer": "A",
+        "is_correct": true,
+        "explanation": "2+2=4",
+        "topic": "Math"
+      }
+    ],
+    "result_id": "res_1793891446541",
+    "timestamp": "2026-11-05 20:40:46"
+  },
+  {
+    "student_id": "u_1793892133585_b7c654",
+    "student_name": "Student Single",
+    "quiz_id": "q1_ef7d68",
+    "quiz_title": "Exam 1",
+    "subject": "Math",
+    "total_questions": 1,
+    "correct_count": 1,
+    "incorrect_count": 0,
+    "total_marks": 1,
+    "percentage": 100.0,
+    "time_expired": false,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "2+2?",
+        "options": {
+          "A": "4",
+          "B": "5"
+        },
+        "student_answer": "A",
+        "correct_answer": "A",
+        "is_correct": true,
+        "explanation": "2+2=4",
+        "topic": "Math"
+      }
+    ],
+    "result_id": "res_1793892133586",
+    "timestamp": "2026-11-05 20:52:13"
+  },
+  {
+    "student_id": "u_1793890437275_892975",
+    "student_name": "sudheer",
+    "quiz_id": "quiz_1793892368367",
+    "quiz_title": "sqs",
+    "subject": "sq",
+    "total_questions": 10,
+    "correct_count": 2,
+    "incorrect_count": 8,
+    "total_marks": 2,
+    "percentage": 20.0,
+    "time_expired": false,
+    "answers": [
+      {
+        "question_id": 1,
+        "question": "What does SQL stand for?",
+        "options": {
+          "A": "Structured Query Language",
+          "B": "Simple Query Language",
+          "C": "Standard Query List",
+          "D": "System Query Logic"
+        },
+        "student_answer": "B",
+        "correct_answer": "A",
+        "is_correct": false,
+        "explanation": "The document defines SQL as \"Structured Query Language\" used to interact with relational databases.",
+        "topic": "Basics of SQL"
+      },
+      {
+        "question_id": 2,
+        "question": "Which of the following is NOT a DML command?",
+        "options": {
+          "A": "SELECT",
+          "B": "INSERT",
+          "C": "UPDATE",
+          "D": "CREATE"
+        },
+        "student_answer": "C",
+        "correct_answer": "D",
+        "is_correct": false,
+        "explanation": "According to the Types of SQL Commands page, DML includes SELECT, INSERT, UPDATE, DELETE. CREATE belongs to DDL.",
+        "topic": "Types of SQL Commands"
+      },
+      {
+        "question_id": 3,
+        "question": "In MySQL, which datatype definition represents an unsigned tiny integer?",
+        "options": {
+          "A": "TINYINT (-128 to 127)",
+          "B": "TINYINT UNSIGNED (0 to 255)",
+          "C": "SMALLINT UNSIGNED",
+          "D": "BIGINT"
+        },
+        "student_answer": "B",
+        "correct_answer": "B",
+        "is_correct": true,
+        "explanation": "The SQL Datatypes page lists \"TINYINT UNSIGNED (0 to 255)\" as the unsigned variant of TINYINT.",
+        "topic": "SQL Datatypes"
+      },
+      {
+        "question_id": 4,
+        "question": "Which constraint ensures that a column cannot contain NULL values and must be unique across the table?",
+        "options": {
+          "A": "NOT NULL",
+          "B": "UNIQUE",
+          "C": "PRIMARY KEY",
+          "D": "FOREIGN KEY"
+        },
+        "student_answer": "D",
+        "correct_answer": "C",
+        "is_correct": false,
+        "explanation": "The Constraints section states that a PRIMARY KEY column is unique and cannot be NULL.",
+        "topic": "Constraints and Keys"
+      },
+      {
+        "question_id": 5,
+        "question": "Which clause is used to limit the number of rows returned by a SELECT statement?",
+        "options": {
+          "A": "WHERE",
+          "B": "LIMIT",
+          "C": "HAVING",
+          "D": "ORDER BY"
+        },
+        "student_answer": "A",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Page 27 describes the LIMIT clause as setting an upper limit on the number of rows returned.",
+        "topic": "Limit Clause"
+      },
+      {
+        "question_id": 6,
+        "question": "Which join returns all rows from the left table and matching rows from the right table?",
+        "options": {
+          "A": "INNER JOIN",
+          "B": "LEFT JOIN",
+          "C": "RIGHT JOIN",
+          "D": "FULL JOIN"
+        },
+        "student_answer": "C",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Page 45 defines LEFT JOIN as returning all records from the left table and the matched records from the right table.",
+        "topic": "Types of Joins"
+      },
+      {
+        "question_id": 7,
+        "question": "Which operator is used in a WHERE clause to test if a value lies within a range?",
+        "options": {
+          "A": "BETWEEN",
+          "B": "LIKE",
+          "C": "IN",
+          "D": "NOT"
+        },
+        "student_answer": "A",
+        "correct_answer": "A",
+        "is_correct": true,
+        "explanation": "Page 26 lists BETWEEN as an operator that selects for a given range.",
+        "topic": "Operators in WHERE Clause"
+      },
+      {
+        "question_id": 8,
+        "question": "When using GROUP BY, which clause can be applied to filter groups based on an aggregate condition?",
+        "options": {
+          "A": "WHERE",
+          "B": "HAVING",
+          "C": "ORDER BY",
+          "D": "LIMIT"
+        },
+        "student_answer": "C",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Pages 31 and 33 explain that HAVING applies conditions after grouping, similar to WHERE but for aggregated rows.",
+        "topic": "HAVING Clause"
+      },
+      {
+        "question_id": 9,
+        "question": "Which SQL statement creates a new database only if it does not already exist?",
+        "options": {
+          "A": "CREATE DATABASE db_name;",
+          "B": "CREATE DATABASE IF NOT EXISTS db_name;",
+          "C": "DROP DATABASE db_name;",
+          "D": "SHOW DATABASES;"
+        },
+        "student_answer": "A",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Page 12 lists \"CREATE DATABASE IF NOT EXISTS db_name;\" as the command to create a database conditionally.",
+        "topic": "Database Related Queries"
+      },
+      {
+        "question_id": 10,
+        "question": "A view in MySQL is best described as:",
+        "options": {
+          "A": "A physical table storing data permanently",
+          "B": "A virtual table based on a SELECT statement",
+          "C": "A stored procedure that updates rows",
+          "D": "A temporary table that disappears after session"
+        },
+        "student_answer": "C",
+        "correct_answer": "B",
+        "is_correct": false,
+        "explanation": "Page 59 defines a view as \"a virtual table based on the result-set of an SQL statement\" that always shows up\u2011to\u2011date data.",
+        "topic": "MySQL Views"
+      }
+    ],
+    "result_id": "res_1793892537940",
+    "timestamp": "2026-11-05 20:58:57"
+  }
+]

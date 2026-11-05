@@ -1,0 +1,355 @@
+[
+  {
+    "quiz_id": "quiz_1793890950897",
+    "teacher_id": "u_1793890365387_06b034",
+    "quiz_title": "sql_grand_test",
+    "subject": "sql",
+    "source_pdf": "SQL_Notes_by_Apna_College__1_.pdf",
+    "created_at": "2026-11-05 20:31:57",
+    "difficulty": "Medium",
+    "time_limit_minutes": 15,
+    "status": "Published",
+    "pdf_context": "--- Page 1 ---\nSQL\n(Notes\nby\nApna\nCollege)\nWhat\nis\nDatabase?\nDatabase\nis\na\ncollection\nof\ninterrelated\ndata.\nWhat\nis\nDBMS?\nDBMS\n(\nDatabase\nManagement\nSystem\n)\nis\nsoftware\nused\nto\ncreate,\nmanage,\nand\norganize\ndatabases.\nWhat\nis\nRDBMS?\n\u25cf\nRDBMS\n(Relational\nDatabase\nManagement\nSystem)\n-\nis\na\nDBMS\nbased\non\nthe\nconcept\nof\ntables\n(also\ncalled\nrelations).\n\u25cf\nData\nis\norganized\ninto\ntables\n(also\nknown\nas\nrelations)\nwith\nrows\n(records)\nand\ncolumns\n(attributes).\n\u25cf\nEg\n-\nMySQL,\nPostgreSQL,\nOracle\netc.\nWhat\nis\nSQL?\nSQL\nis\nStructured\nQuery\nLanguage\n-\nused\nto\nstore,\nmanipulate\nand\nretrieve\ndata\nfrom\nRDBMS.\n(It\nis\nnot\na\ndatabase,\nit\nis\na\nlanguage\nused\nto\ninteract\nwith\ndatabase)\nWe\nuse\nSQL\nfor\nCRUD\nOperations\n:\n\u25cf\nCREATE\n-\nTo\ncreate\ndatabases,\ntables,\ninsert\ntuples\nin\ntables\netc\n\u25cf\nREAD\n-\nTo\nread\ndata\npresent\nin\nthe\ndatabase.\n\u25cf\nUPDATE\n-\nModify\nalready\ninserted\ndata.\n\u25cf\nDELETE\n-\nDelete\ndatabase,\ntable\nor\nspecific\ndata\npoint/tuple/row\nor\nmultiple\nrows.\n*Note\n-\nSQL\nkeywords\nare\nNOT\ncase\nsensitive.\nEg:\nselect\nis\nthe\nsame\nas\nSELECT\nin\nSQL.\nSQL\nv/s\nMySQL\nSQL\nis\na\nlanguage\nused\nto\nperform\nCRUD\noperations\nin\nRelational\nDB,\nwhile\nMySQL\nis\na\nRDBMS\nthat\nuses\nSQL.\n\n--- Page 2 ---\nSQL\nData\nTypes\nIn\nSQL,\ndata\ntypes\ndefine\nthe\nkind\nof\ndata\nthat\ncan\nbe\nstored\nin\na\ncolumn\nor\nvariable.\nTo\nSee\nall\ndata\ntypes\nof\nMYSQL,\nvisit\n:\nhttps://dev.mysql.com/doc/refman/8.0/en/data-types.html\nHere\nare\nthe\nfrequently\nused\nSQL\ndata\ntypes:\nDATATYPE\nDESCRIPTION\nUSAGE\nCHAR\nstring(0-255),\ncan\nstore\ncharacters\nof\nfixed\nlength\nCHAR(50)\nVARCHAR\nstring(0-255),\ncan\nstore\ncharacters\nup\nto\ngiven\nlength\nVARCHAR(50)\nBLOB\nstring(0-65535),\ncan\nstore\nbinary\nlarge\nobject\nBLOB(1000)\nINT\ninteger(\n-2,147,483,648\nto\n2,147,483,647\n)\nINT\nTINYINT\ninteger(-128\nto\n127)\nTINYINT\nBIGINT\ninteger(\n-9,223,372,036,854,775,808\nto\n9,223,372,036,854,775,807\n)\nBIGINT\nBIT\ncan\nstore\nx-bit\nvalues.\nx\ncan\nrange\nfrom\n1\nto\n64\nBIT(2)\nFLOAT\nDecimal\nnumber\n-\nwith\nprecision\nto\n23\ndigits\nFLOAT\nDOUBLE\nDecimal\nnumber\n-\nwith\n24\nto\n53\ndigits\nDOUBLE\nBOOLEAN\nBoolean\nvalues\n0\nor\n1\nBOOLEAN\nDATE\ndate\nin\nformat\nof\nYYYY-MM-DD\nranging\nfrom\n1000-01-01\nto\n9999-12-31\nDATE\nTIME\nHH:MM:SS\nTIME\nYEAR\nyear\nin\n4\ndigits\nformat\nranging\nfrom\n1901\nto\n2155\nYEAR\n*Note\n-\nCHAR\nis\nfor\nfixed\nlength\n&\nVARCHAR\nis\nfor\nvariable\nlength\nstrings.\nGenerally,\nVARCHAR\nis\nbetter\nas\nit\nonly\noccupies\nnecessary\nmemory\n&\nworks\nmore\nefficiently.\nWe\ncan\nalso\nuse\nUNSIGNED\nwith\ndatatypes\nwhen\nwe\nonly\nhave\npositive\nvalues\nto\nadd.\nEg\n-\nUNSIGNED\nINT\nTypes\nof\nSQL\nCommands:\n\n--- Page 3 ---\n1.\nDQL\n(Data\nQuery\nLanguage)\n:\nUsed\nto\nretrieve\ndata\nfrom\ndatabases.\n(SELECT)\n2.\nDDL\n(Data\nDefinition\nLanguage)\n:\nUsed\nto\ncreate,\nalter,\nand\ndelete\ndatabase\nobjects\nlike\ntables,\nindexes,\netc.\n(CREATE,\nDROP,\nALTER,\nRENAME,\nTRUNCATE)\n3.\nDML\n(Data\nManipulation\nLanguage)\n:\nUsed\nto\nmodify\nthe\ndatabase.\n(INSERT,\nUPDATE,\nDELETE)\n4.\nDCL\n(Data\nControl\nLanguage)\n:\nUsed\nto\ngrant\n&\nrevoke\npermissions.\n(GRANT,\nREVOKE)\n5.\nTCL\n(Transaction\nControl\nLanguage)\n:\nUsed\nto\nmanage\ntransactions.\n(COMMIT,\nROLLBACK,\nSTART\nTRANSACTIONS,\nSAVEPOINT)\n1.\nData\nDefinition\nLanguage\n(DDL)\nData\nDefinition\nLanguage\n(DDL)\nis\na\nsubset\nof\nSQL\n(Structured\nQuery\nLanguage)\nresponsible\nfor\ndefining\nand\nmanaging\nthe\nstructure\nof\ndatabases\nand\ntheir\nobjects.\nDDL\ncommands\nenable\nyou\nto\ncreate,\nmodify,\nand\ndelete\ndatabase\nobjects\nlike\ntables,\nindexes,\nconstraints,\nand\nmore.\nKey\nDDL\nCommands\nare:\n\u25cf\nCREATE\nTABLE:\n\u25cb\nUsed\nto\ncreate\na\nnew\ntable\nin\nthe\ndatabase.\n\u25cb\nSpecifies\nthe\ntable\nname,\ncolumn\nnames,\ndata\ntypes,\nconstraints,\nand\nmore.\n\u25cb\nExample:\nCREATE\nTABLE\nemployees\n(id\nINT\nPRIMARY\nKEY,\nname\nVARCHAR(50),\nsalary\nDECIMAL(10,\n2));\n\u25cf\nALTER\nTABLE:\n\u25cb\nUsed\nto\nmodify\nthe\nstructure\nof\nan\nexisting\ntable.\n\u25cb\nYou\ncan\nadd,\nmodify,\nor\ndrop\ncolumns,\nconstraints,\nand\nmore.\n\u25cb\nExample:\nALTER\nTABLE\nemployees\nADD\nCOLUMN\nemail\nVARCHAR(100);\n\u25cf\nDROP\nTABLE:\n\u25cb\nUsed\nto\ndelete\nan\nexisting\ntable\nalong\nwith\nits\ndata\nand\nstructure.\n\u25cb\nExample:\nDROP\nTABLE\nemployees;\n\n--- Page 4 ---\n\u25cf\nCREATE\nINDEX:\n\u25cb\nUsed\nto\ncreate\nan\nindex\non\none\nor\nmore\ncolumns\nin\na\ntable.\n\u25cb\nImproves\nquery\nperformance\nby\nenabling\nfaster\ndata\nretrieval.\n\u25cb\nExample:\nCREATE\nINDEX\nidx_employee_name\nON\nemployees\n(name);\n\u25cf\nDROP\nINDEX:\n\u25cb\nUsed\nto\nremove\nan\nexisting\nindex\nfrom\na\ntable.\n\u25cb\nExample:\nDROP\nINDEX\nidx_employee_name;\n\u25cf\nCREATE\nCONSTRAINT:\n\u25cb\nUsed\nto\ndefine\nconstraints\nthat\nensure\ndata\nintegrity.\n\u25cb\nConstraints\ninclude\nPRIMARY\nKEY,\nFOREIGN\nKEY,\nUNIQUE,\nNOT\nNULL,\nand\nCHECK.\n\u25cb\nExample:\nALTER\nTABLE\norders\nADD\nCONSTRAINT\nfk_customer\nFOREIGN\nKEY\n(customer_id)\nREFERENCES\ncustomers(id);\n\u25cf\nDROP\nCONSTRAINT:\n\u25cb\nUsed\nto\nremove\nan\nexisting\nconstraint\nfrom\na\ntable.\n\u25cb\nExample:\nALTER\nTABLE\norders\nDROP\nCONSTRAINT\nfk_customer;\n\u25cf\nTRUNCATE\nTABLE:\n\u25cb\nUsed\nto\ndelete\nthe\ndata\ninside\na\ntable,\nbut\nnot\nthe\ntable\nitself.\n\u25cb\nSyntax\n\u2013\nTRUNCATE\nTABLE\ntable_name\n2.\nDATA\nQUERY/RETRIEVAL\nLANGUAGE\n(DQL\nor\nDRL)\nDQL\n(Data\nQuery\nLanguage)\nis\na\nsubset\nof\nSQL\nfocused\non\nretrieving\ndata\nfrom\ndatabases.\nThe\nSELECT\nstatement\nis\nthe\nfoundation\nof\nDQL\nand\nallows\nus\nto\nextract\nspecific\ncolumns\nfrom\na\ntable.\n\u25cf\nSELECT:\nThe\nSELECT\nstatement\nis\nused\nto\nselect\ndata\nfrom\na\ndatabase.\n\n--- Page 5 ---\nSyntax:\nSELECT\ncolumn1,\ncolumn2,\n...\nFROM\ntable_name;\nHere,\ncolumn1,\ncolumn2,\n...\nare\nthe\nfield\nnames\nof\nthe\ntable.\nIf\nyou\nwant\nto\nselect\nall\nthe\nfields\navailable\nin\nthe\ntable,\nuse\nthe\nfollowing\nsyntax:\nSELECT\n*\nFROM\ntable_name;\nEx:\nSELECT\nCustomerName,\nCity\nFROM\nCustomers;\n\u25cf\nWHERE:\nThe\nWHERE\nclause\nis\nused\nto\nfilter\nrecords.\nSyntax:\nSELECT\ncolumn1,\ncolumn2,\n...\nFROM\ntable_name\nWHERE\ncondition;\nEx:\nSELECT\n*\nFROM\nCustomers\nWHERE\nCountry='Mexico';\nOperators\nused\nin\nWHERE\nare:\n=\n:\nEqual\n>\n:\nGreater\nthan\n<\n:\nLess\nthan\n>=\n:\nGreater\nthan\nor\nequal\n<=\n:\nLess\nthan\nor\nequal\n<>\n:\nNot\nequal.\nNote:\nIn\nsome\nversions\nof\nSQL\nthis\noperator\nmay\nbe\nwritten\nas\n!=\n\u25cf\nAND,\nOR\nand\nNOT:\n-\nThe\nWHERE\nclause\ncan\nbe\ncombined\nwith\nAND,\nOR,\nand\nNOT\noperators.\n-\nThe\nAND\nand\nOR\noperators\nare\nused\nto\nfilter\nrecords\nbased\non\nmore\nthan\none\ncondition:\n-\nThe\nAND\noperator\ndisplays\na\nrecord\nif\nall\nthe\nconditions\nseparated\nby\nAND\nare\nTRUE.\n-\nThe\nOR\noperator\ndisplays\na\nrecord\n\n\n[... content truncated for optimal context ...]\n\nN\noperator\ncombines\nthe\nresult\nsets\nof\ntwo\nor\nmore\nSELECT\nqueries\ninto\na\nsingle\nresult\nset.\nIt\nremoves\nduplicates\nby\ndefault,\nmeaning\nthat\nif\nthere\nare\nidentical\nrows\nin\nthe\nresult\nsets,\nonly\none\ninstance\nof\neach\nrow\nwill\nappear\nin\nthe\nfinal\nresult.\nExample:\nAssume\nwe\nhave\ntwo\ntables:\nCustomers\nand\nSuppliers.\n\n--- Page 23 ---\nCustomers\nTable:\nCustomerID\nCustomerName\n1\nAlice\n2\nBob\nSuppliers\nTable:\nSupplierID\nSupplierName\n101\nSupplierA\n102\nSupplierB\nUNION\nQuery:\nSELECT\nCustomerName\nFROM\nCustomers\nUNION\nSELECT\nSupplierName\nFROM\nSuppliers;\nResult:\nCustomerName\nAlice\nBob\nSupplierA\nSupplierB\n2.\nINTERSECT:\nThe\nINTERSECT\noperator\nreturns\nthe\ncommon\nrows\nthat\nexist\nin\nthe\nresult\nsets\nof\ntwo\nor\nmore\nSELECT\nqueries.\nIt\nonly\nreturns\ndistinct\nrows\nthat\nappear\nin\nall\nresult\nsets.\n\n--- Page 24 ---\nExample:\nUsing\nthe\nsame\ntables\nas\nbefore.\nSELECT\nCustomerName\nFROM\nCustomers\nINTERSECT\nSELECT\nSupplierName\nFROM\nSuppliers;\nResult:\nCustomerName\nIn\nthis\nexample,\nthere\nare\nno\ncommon\nnames\nbetween\ncustomers\nand\nsuppliers,\nso\nthe\nresult\nis\nan\nempty\nset.\n3.\nEXCEPT\n(or\nMINUS):\nThe\nEXCEPT\noperator\n(also\nknown\nas\nMINUS\nin\nsome\ndatabases)\nreturns\nthe\ndistinct\nrows\nthat\nare\npresent\nin\nthe\nresult\nset\nof\nthe\nfirst\nSELECT\nquery\nbut\nnot\nin\nthe\nresult\nset\nof\nthe\nsecond\nSELECT\nquery.\nExample:\nUsing\nthe\nsame\ntables\nas\nbefore.\nSELECT\nCustomerName\nFROM\nCustomers\nEXCEPT\nSELECT\nSupplierName\nFROM\nSuppliers;\nResult:\nCustomerName\nAlice\nBob\nIn\nthis\nexample,\nthe\nnames\n\"Alice\"\nand\n\"Bob\"\nare\ncustomers\nbut\nnot\nsuppliers,\nso\nthey\nappear\nin\nthe\nresult\nset.\n4.\nUNION\nALL:\nThe\nUNION\nALL\noperator\nperforms\nthe\nsame\nfunction\nas\nthe\nUNION\noperator\nbut\ndoes\nnot\nremove\nduplicates\nfrom\nthe\nresult\nset.\nIt\nsimply\nconcatenates\nall\nrows\nfrom\nthe\ndifferent\nresult\nsets.\n\n--- Page 25 ---\nExample:\nUsing\nthe\nsame\ntables\nas\nbefore.\nSELECT\nCustomerName\nFROM\nCustomers\nUNION\nALL\nSELECT\nSupplierName\nFROM\nSuppliers;\nResult:\nCustomerName\nAlice\nBob\nSupplierA\nSupplierB\nDifference\nbetween\nSet\nOperations\nand\nJoins\nAspect\nSet\nOperations\nJoins\nPurpose\nManipulate\nresult\nsets\nbased\non\nset\ntheory\nprinciples.\nCombine\ndata\nfrom\nrelated\ntables\nbased\non\nspeci\ufb01ed\nconditions.\n\n--- Page 26 ---\nData\nSource\nResult\nsets\nof\nSELECT\nqueries.\nTables\nthat\nare\nrelated\nby\ncommon\ncolumns.\nCombining\nRows\nCombine\nrows\nfrom\ndifferent\nresult\nsets.\nMay\nremove\nduplicates.\nCombine\nrows\nfrom\ndifferent\ntables\nbased\non\nspeci\ufb01ed\nconditions.\nOutput\nColumns\nRequire\nthe\nSELECT\nqueries\nto\nhave\nthe\nsame\nnumber\nof\noutput\ncolumns\nand\ncompatible\ndata\ntypes.\nCan\ncombine\ncolumns\nfrom\ndifferent\ntables,\nregardless\nof\ndata\ntypes\nor\ncolumn\nnumbers.\nCommon\nOperations\nUNION,\nINTERSECT,\nEXCEPT\n(MINUS).\nINNER\nJOIN,\nLEFT\nJOIN,\nRIGHT\nJOIN,\nFULL\nJOIN.\nConditional\nRequirements\nNo\nspeci\ufb01c\njoin\nconditions\nare\nrequired.\nRequire\nspeci\ufb01ed\njoin\nconditions\nfor\ncombining\ndata.\nHandling\nDuplicates\nUNION\nremoves\nduplicates\nby\ndefault.\nJoins\ndo\nnot\ninherently\nhandle\nduplicates;\nit\ndepends\non\nthe\njoin\ntype\nand\ndata.\n\n--- Page 27 ---\nUsage\nScenarios\nUseful\nfor\ncombining\nand\nanalysing\nrelated\ndata\nfrom\ndifferent\nqueries\nor\ntables.\nUsed\nto\nretrieve\nand\nrelate\ndata\nfrom\ndifferent\ntables\nbased\non\ntheir\nrelationships.\nResult\nSet\nStructure\nResult\nsets\nmay\nhave\ndifferent\ncolumn\nnames,\nbut\ndata\ntypes\nand\ncounts\nmust\nmatch.\nResult\nsets\ncan\nhave\ndifferent\ncolumn\nnames,\ndata\ntypes,\nand\ncounts.\nPerformance\nConsiderations\nGenerally\nfaster\nand\nless\ncomplex\nthan\njoins.\nJoins\ncan\nbe\nmore\ncomplex\nand\nresource-intensive,\nespecially\nfor\nlarger\ndatasets.\nSUB\nQUERIES\nSubqueries,\nalso\nknown\nas\nnested\nqueries\nor\ninner\nqueries,\nallow\nyou\nto\nuse\nthe\nresult\nof\none\nquery\n(the\ninner\nquery)\nas\nthe\ninput\nfor\nanother\nquery\n(the\nouter\nquery).\nSubqueries\nare\noften\nused\nto\nretrieve\ndata\nthat\nwill\nbe\nused\nfor\nfiltering,\ncomparison,\nor\ncalculation\nwithin\nthe\ncontext\nof\na\nlarger\nquery.\nThey\nare\na\nway\nto\nbreak\ndown\ncomplex\ntasks\ninto\nsmaller,\nmanageable\nsteps.\nSyntax:\nSELECT\ncolumns\n\n--- Page 28 ---\nFROM\ntable\nWHERE\ncolumn\nOPERATOR\n(SELECT\ncolumn\nFROM\ntable\nWHERE\ncondition);\nIn\nthis\nsyntax:\n\u25cf\ncolumns\nrefers\nto\nthe\nspecific\ncolumns\nyou\nwant\nto\nretrieve\nfrom\nthe\nouter\nquery.\n\u25cf\ntable\nis\nthe\nname\nof\nthe\ntable\nyou're\nquerying.\n\u25cf\ncolumn\nis\nthe\ncolumn\nyou're\napplying\nthe\noperator\nto\nin\nthe\nouter\nquery.\n\u25cf\nOPERATOR\nis\na\ncomparison\noperator\nsuch\nas\n=,\n>,\n<,\nIN,\nNOT\nIN,\netc.\n\u25cf\n(SELECT\ncolumn\nFROM\ntable\nWHERE\ncondition)\nis\nthe\nsubquery\nthat\nprovides\nthe\ninput\nfor\nthe\ncomparison.\nExample:\nConsider\ntwo\ntables:\nProducts\nand\nOrders.\nProducts\nTable:\nProductID\nProductName\nPrice\n1\nLaptop\n1000\n2\nSmartphone\n500\n3\nHeadphones\n50\nOrders\nTable:\nOrderID\nProductID\nQuantity\n101\n1\n2\n102\n3\n1\nFor\nExample:\nRetrieve\nthe\nproduct\nnames\nand\nquantities\nfor\norders\nwith\na\ntotal\ncost\ngreater\nthan\nthe\naverage\nprice\nof\nall\nproducts.\nSELECT\nProductName,\nQuantity\nFROM\nProducts\nWHERE\nPrice\n*\nQuantity\n>\n(SELECT\nAVG(Price)\nFROM\nProducts);\nResult:\nProductName\nQuantity\n\n--- Page 29 ---\nLaptop\n2\nDifferences\nBetween\nSubqueries\nand\nJoins:\nAspect\nSubqueries\nJoins\nPurpose\nRetrieve\ndata\nfor\nfiltering,\ncomparison,\nor\ncalculation\nwithin\nthe\ncontext\nof\na\nlarger\nquery.\nCombine\ndata\nfrom\nrelated\ntables\nbased\non\nspecified\nconditions.\nData\nSource\nResult\nof\none\nquery\nused\nas\ninput\nfor\nanother\nquery.\nData\nfrom\nmultiple\nrelated\ntables.\nCombining\nRows\nNot\nused\nfor\ncombining\nrows;\nused\nto\nfilter\nor\nevaluate\ndata.\nCombines\nrows\nfrom\ndifferent\ntables\nbased\non\nspecified\njoin\nconditions.\nResult\nSet\nStructure\nSubqueries\nreturn\nscalar\nvalues,\nsingle-column\nresults,\nor\nsmall\nresult\nsets.\nJoins\nreturn\nmulti-column\nresult\nsets.\nPerformance\nConsiderations\nSubqueries\ncan\nbe\nslower\nand\nless\nefficient,\nespecially\nwhen\ndealing\nwith\nlarge\ndatasets.\nJoins\ncan\nbe\nmore\nefficient\nfor\ncombining\ndata\nfrom\nmultiple\ntables.\nComplexity\nSubqueries\ncan\nbe\neasier\nto\nunderstand\nfor\nsimple\ntasks\nor\nsmaller\ndatasets.\nJoins\ncan\nbecome\ncomplex,\nbut\nare\nmore\nsuited\nfor\nhandling\nlarge-scale\ndata\nretrieval\nand\ncombination\ntasks.\nVersatility\nSubqueries\ncan\nbe\nused\nin\nvarious\nclauses:\nWHERE,\nFROM,\nHAVING,\netc.\nJoins\nare\nprimarily\nused\nin\nthe\nFROM\nclause\nfor\ncombining\ntables.",
+    "questions": [
+      {
+        "question_id": 1,
+        "question": "Which SQL command is used to permanently remove a table and its data?",
+        "options": {
+          "A": "DROP TABLE",
+          "B": "TRUNCATE TABLE",
+          "C": "DELETE",
+          "D": "ALTER TABLE"
+        },
+        "correct_answer": "A",
+        "explanation": "DROP TABLE is a DDL command that deletes the table definition along with all its data, as described in the document under DDL commands.",
+        "topic": "DDL Commands"
+      },
+      {
+        "question_id": 2,
+        "question": "What is the main difference between CHAR and VARCHAR data types as described in the document?",
+        "options": {
+          "A": "CHAR stores variable\u2011length strings",
+          "B": "VARCHAR stores fixed\u2011length strings",
+          "C": "CHAR stores fixed\u2011length strings",
+          "D": "VARCHAR stores binary data"
+        },
+        "correct_answer": "C",
+        "explanation": "The document states that CHAR is for fixed\u2011length strings while VARCHAR is for variable\u2011length strings, making option C correct.",
+        "topic": "Data Types"
+      },
+      {
+        "question_id": 3,
+        "question": "Which operators can be used in a WHERE clause to test inequality according to the document?",
+        "options": {
+          "A": "!=",
+          "B": "<>",
+          "C": "Both <> and != (in some versions)",
+          "D": "Only <>"
+        },
+        "correct_answer": "C",
+        "explanation": "The document lists <> as the standard not\u2011equal operator and notes that some SQL versions also allow !=, so both are valid.",
+        "topic": "WHERE Clause Operators"
+      },
+      {
+        "question_id": 4,
+        "question": "In the document, which SQL language component is responsible for granting and revoking permissions?",
+        "options": {
+          "A": "DML",
+          "B": "DCL",
+          "C": "DDL",
+          "D": "TCL"
+        },
+        "correct_answer": "B",
+        "explanation": "DCL (Data Control Language) includes GRANT and REVOKE commands for managing permissions, as outlined in the Types of SQL Commands section.",
+        "topic": "SQL Command Categories"
+      },
+      {
+        "question_id": 5,
+        "question": "Which set operation removes duplicate rows by default?",
+        "options": {
+          "A": "UNION ALL",
+          "B": "INTERSECT",
+          "C": "UNION",
+          "D": "EXCEPT"
+        },
+        "correct_answer": "C",
+        "explanation": "UNION combines result sets and eliminates duplicate rows automatically, whereas UNION ALL retains duplicates.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 6,
+        "question": "According to the document, what does the EXCEPT (or MINUS) operator return?",
+        "options": {
+          "A": "Rows common to both queries",
+          "B": "Rows only in the first query",
+          "C": "All rows from both queries",
+          "D": "Rows only in the second query"
+        },
+        "correct_answer": "B",
+        "explanation": "EXCEPT returns distinct rows that appear in the first SELECT result set but not in the second, as explained in the Set Operations section.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 7,
+        "question": "Which statement about subqueries is true based on the document?",
+        "options": {
+          "A": "Subqueries can only appear in the SELECT clause",
+          "B": "Subqueries always return multiple columns",
+          "C": "Subqueries can be used in the WHERE clause with comparison operators",
+          "D": "Subqueries are faster than joins"
+        },
+        "correct_answer": "C",
+        "explanation": "The document shows subqueries used inside WHERE with operators such as =, >, IN, etc., making option C correct.",
+        "topic": "Subqueries"
+      },
+      {
+        "question_id": 8,
+        "question": "Which command would you use to add a new column named \"email\" of type VARCHAR(100) to an existing table \"employees\"?",
+        "options": {
+          "A": "CREATE TABLE employees ADD email VARCHAR(100);",
+          "B": "ALTER TABLE employees ADD COLUMN email VARCHAR(100);",
+          "C": "MODIFY TABLE employees ADD email VARCHAR(100);",
+          "D": "UPDATE TABLE employees SET email = VARCHAR(100);"
+        },
+        "correct_answer": "B",
+        "explanation": "ALTER TABLE ... ADD COLUMN is the syntax shown in the document for adding a column to an existing table.",
+        "topic": "DDL \u2013 ALTER TABLE"
+      },
+      {
+        "question_id": 9,
+        "question": "If you need to store a large binary object up to 65,535 bytes, which data type should you choose according to the document?",
+        "options": {
+          "A": "BLOB",
+          "B": "VARCHAR",
+          "C": "TEXT",
+          "D": "CHAR"
+        },
+        "correct_answer": "A",
+        "explanation": "The document lists BLOB as a string type that can store binary large objects up to 65,535 bytes.",
+        "topic": "Data Types"
+      },
+      {
+        "question_id": 10,
+        "question": "Which of the following is NOT a DML command as per the document?",
+        "options": {
+          "A": "INSERT",
+          "B": "UPDATE",
+          "C": "DELETE",
+          "D": "CREATE"
+        },
+        "correct_answer": "D",
+        "explanation": "INSERT, UPDATE, and DELETE are listed under DML; CREATE belongs to DDL, so it is not a DML command.",
+        "topic": "SQL Command Categories"
+      },
+      {
+        "question_id": 11,
+        "question": "What does the TRUNCATE TABLE command do?",
+        "options": {
+          "A": "Deletes the table structure and data",
+          "B": "Deletes only the data but keeps the table structure",
+          "C": "Deletes specific rows based on a condition",
+          "D": "Renames the table"
+        },
+        "correct_answer": "B",
+        "explanation": "TRUNCATE TABLE removes all rows from a table while preserving the table definition, as described in the DDL section.",
+        "topic": "DDL \u2013 TRUNCATE"
+      },
+      {
+        "question_id": 12,
+        "question": "According to the document, which statement best describes the difference between UNION and UNION ALL?",
+        "options": {
+          "A": "UNION removes duplicates, UNION ALL does not",
+          "B": "UNION keeps duplicates, UNION ALL removes duplicates",
+          "C": "Both remove duplicates",
+          "D": "Both keep duplicates"
+        },
+        "correct_answer": "A",
+        "explanation": "UNION eliminates duplicate rows by default, whereas UNION ALL concatenates all rows including duplicates.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 13,
+        "question": "In the example provided for set operations, which result set would be empty?",
+        "options": {
+          "A": "UNION of Customers and Suppliers",
+          "B": "INTERSECT of Customers and Suppliers",
+          "C": "EXCEPT of Customers and Suppliers",
+          "D": "UNION ALL of Customers and Suppliers"
+        },
+        "correct_answer": "B",
+        "explanation": "The document shows that INTERSECT returns common rows; since there are no common names between the two tables, the result is empty.",
+        "topic": "Set Operations"
+      },
+      {
+        "question_id": 14,
+        "question": "Which SQL keyword is case\u2011insensitive according to the document?",
+        "options": {
+          "A": "SELECT",
+          "B": "FROM",
+          "C": "WHERE",
+          "D": "All of the above"
+        },
+        "correct_answer": "D",
+        "explanation": "The document explicitly states that SQL keywords are NOT case sensitive, meaning SELECT, FROM, WHERE, etc., can be written in any case.",
+        "topic": "SQL Basics"
+      },
+      {
+        "question_id": 15,
+        "question": "Which data type would you use to store a year value ranging from 1901 to 2155?",
+        "options": {
+          "A": "DATE",
+          "B": "YEAR",
+          "C": "INT",
+          "D": "SMALLINT"
+        },
+        "correct_answer": "B",
+        "explanation": "The YEAR data type stores a 4\u2011digit year within the range 1901 to 2155, as listed in the data types table.",
+        "topic": "Data Types"
+      }
+    ]
+  },
+  {
+    "quiz_id": "quiz_1793892368367",
+    "teacher_id": "u_1793892201899_15e46c",
+    "quiz_title": "sqs",
+    "subject": "sq",
+    "source_pdf": "SQL__notes___1_.pdf",
+    "created_at": "2026-11-05 20:55:55",
+    "difficulty": "Medium",
+    "time_limit_minutes": 10,
+    "status": "Published",
+    "pdf_context": "--- Page 1 ---\nSQL\nAPNA\n COLLEGE\nby\n\n--- Page 2 ---\nDatabase\nA software application used to manage our DB is called DBMS (Database Management System)\nDatabase is collection of data in a format that can be easily accessed (Digital)\nAPNA\n COLLEGE\n\n--- Page 3 ---\nTypes of Databases\nNon-relational (NoSQL)Relational\nData stored in tables data not stored in tables\n** We use SQL to work with relational DBMS\nAPNA\n COLLEGE\n\n--- Page 4 ---\nWhat is SQL?\nSQL is a programming language used to interact with relational databases.\nStructured Query Language\nIt is used to perform CRUD operations :\nCreate\nRead\nUpdate\nDelete\nAPNA\n COLLEGE\n\n--- Page 5 ---\nDatabase Structure \nDatabase\nTable 1\nData\nTable 2\nData\nAPNA\n COLLEGE\n\n--- Page 6 ---\nWhat is a table?\nStudent table\nAPNA\n COLLEGE\n\n--- Page 7 ---\nCreating our First Database\nCREATE DATABASE db_name;\nDROP DATABASE db_name;\nOur first SQL Query\nAPNA\n COLLEGE\n\n--- Page 8 ---\nCreating our First Table\nCREATE TABLE table_name ( \n    column_name1 datatype constraint,\n    column_name2 datatype constraint,\n    column_name2 datatype constraint\n);\nUSE db_name;\nAPNA\n COLLEGE\n\n--- Page 9 ---\nSQL Datatypes\nThey define the type of values that can be stored in a column\nAPNA\n COLLEGE\n\n--- Page 10 ---\nSQL Datatypes\nSigned & Unsigned\nTINYINT (-128 to 127)\nTINYINT UNSIGNED (0 to 255)\nAPNA\n COLLEGE\n\n--- Page 11 ---\nTypes of SQL Commands\nDDL (Data Definition Language) : create, alter, rename, truncate & drop\nDML (Data Manipulation Language) : select, insert, update & delete\nDCL (Data Control Language) : grant & revoke permission to users\nDQL (Data Query Language) : select\nTCL (Transaction Control Language) : start transaction, commit, rollback etc.\nAPNA\n COLLEGE\n\n--- Page 12 ---\nDatabase related Queries\nCREATE DATABASE db_name;\nDROP DATABASE db_name;\nSHOW DATABASES;\nSHOW TABLES;\nCREATE DATABASE IF NOT EXISTS db_name;\nDROP DATABASE IF EXISTS db_name;\nAPNA\n COLLEGE\n\n--- Page 13 ---\nTable related Queries\nCREATE TABLE table_name ( \n    column_name1 datatype constraint,\n    column_name2 datatype constraint,\n);\nCreate\nAPNA\n COLLEGE\n\n--- Page 14 ---\nTable related Queries\nSELECT * FROM table_name;\nSelect & View ALL columns\nAPNA\n COLLEGE\n\n--- Page 15 ---\nTable related Queries\nInsert\nINSERT INTO table_name \n(colname1, colname2);\nVALUES \n(col1_v1, col2_v1), \n(col1_v2, col2_v2);\nAPNA\n COLLEGE\n\n--- Page 16 ---\nKeys\nPrimary Key\nForeign Key\nIt is a column (or set of columns) in a table that uniquely identifies each row. (a unique id)\nThere is only 1 PK & it should be NOT null.\nA foreign key is a column (or set of columns) in a table that refers to the primary key in another table.\nFKs can have duplicate & null values.\nThere can be multiple FKs.\nAPNA\n COLLEGE\n\n--- Page 17 ---\nKeys\ntable1 - Student table2 - City\nAPNA\n COLLEGE\n\n--- Page 18 ---\nConstraints\nNOT NULL \nSQL constraints are used to specify rules for data in a table.\nUNIQUE\nPRIMARY KEY\ncolumns cannot have a null value\nall values in column are different\nmakes a column unique & not null but used only for one\nAPNA\n COLLEGE\n\n--- Page 19 ---\nConstraints\nFOREIGN KEY prevent actions that would destroy links between tables\nDEFAULT sets the default value of a column\nAPNA\n COLLEGE\n\n--- Page 20 ---\nConstraints\nCHECK it can limit the values allowed in a column\nAPNA\n COLLEGE\n\n--- Page 21 ---\nCreate this sample table Insert this data\nAPNA\n COLLEGE\n\n--- Page 22 ---\nSelect in Detail\nused to select any data from the database\nBasic Syntax\nSELECT  col1, col2 FROM table_name;\nTo Select ALL\nSELECT  * FROM table_name;\nAPNA\n COLLEGE\n\n--- Page 23 ---\nWhere Clause\nTo define some conditions\nSELECT  col1, col2 FROM table_name\nWHERE conditions;\nAPNA\n COLLEGE\n\n--- Page 24 ---\nArithmetic Operators : +(addition) , -(subtraction), *(multiplication), /(division), %(modulus)\nUsing Operators in WHERE\nComparison Operators : = (equal to), != (not equal to), > , >=, <, <= \nLogical Operators : AND, OR , NOT, IN, BETWEEN, ALL, LIKE, ANY\nBitwise Operators : & (Bitwise AND), | (Bitwise OR)\nWhere Clause\nAPNA\n COLLEGE\n\n--- Page 25 ---\nOperators\nAND (to check for both conditions to be true)\nOR (to check for one of the conditions to be true)\nAPNA\n COLLEGE\n\n--- Page 26 ---\nAPNA\n COLLEGE\nBetween (selects for a given range)\nIn (matches any value in the list)\nNOT (to negate the given condition)\nOperators\n\n--- Page 27 ---\nLimit Clause\nSets an upper limit on number of (tuples)rows to be returned\nSELECT  col1, col2 FROM table_name\nLIMIT number;\nAPNA\n COLLEGE\n\n--- Page 28 ---\nOrder By Clause\nTo sort in ascending (ASC) or descending order (DESC)\nSELECT  col1, col2 FROM table_name\nORDER BY col_name(s) ASC;\nAPNA\n COLLEGE\n\n--- Page 29 ---\nAggregate Functions\nAggregare functions perform a calculation on a set of values, and return a single value.\nCOUNT( )\nMAX( )\nMIN( )\nSUM( )\nAVG( )\nGet Average marks \nGet Maximum Marks\nAPNA\n COLLEGE\n\n--- Page 30 ---\nGroup By Clause\nGroups rows that have the same values into summary rows. \nIt collects data from multiple records and groups the result by one or more column.\n*Generally we use group by with some aggregation function. \nCount number of students in each city\nAPNA\n COLLEGE\n\n--- Page 31 ---\nHaving Clause\nSimilar to Where i.e. applies some condition on rows. \nUsed when we want to apply any condition after grouping.\nCount number of students in each city where max marks cross 90.\nAPNA\n COLLEGE\n\n--- Page 32 ---\nGeneral Order\nSELECT  column(s)\nFROM table_name\nWHERE condition\nGROUP BY column(s)\nHAVING condit ion\nORDER BY column(s) ASC;\nAPNA\n COLLEGE\n\n--- Page 33 ---\nHaving Clause\nSimilar to Where i.e. applies some condition on rows. \nUsed when we want to apply any condition after grouping.\nCount number of students in each city where max marks cross 90.\nAPNA\n COLLEGE\n\n--- Page 34 ---\nTable related Queries\nUpdate (to update existing rows)\nUPDATE table_name \nSET col1 = val1, col2 = val2\nWHERE condition;\nAPNA\n COLLEGE\n\n--- Page 35 ---\nTable related Queries\nDelete (to delete existing rows)\nDELETE FROM table_name \nWHERE condition;\nAPNA\n COLLEGE\n\n--- Page 36 ---\nCascading for FK\nOn Delete Cascade\nOn Update Cascade\nWhen we create a foreign key using this option, it deletes the referencing rows in the child table\nwhen the referenced row is deleted in the parent table which has a primary key.\nWhen we create a foreign key using UPDATE CASCADE the referencing rows are updated in the child\ntable when the referenced row is updated in the parent table which has a primary key.\nAPNA\n COLLEGE\n\n--- Page 37 ---\nTable related Queries\nAlter (to change the schema) \nALTER TABLE table_name \nADD COLUMN column_name datatype constraint; \nALTER TABLE table_name \nDROP COLUMN column_name; \nALTER TABLE table_name \nRENAME TO new_table_name; \nADD Column\nDROP Column\nRENAME Table\nAPNA\n COLLEGE\n\n--- Page 38 ---\nTable related Queries\nALTER TABLE table_name \nMODIFY col_name new_datatype new_constraint; \nALTER TABLE table_name \nCHANGE COLUMN old_name new_name new_datatype new_constraint; \nMODIFY Column (modify datatype/ constraint)\nCHANGE Column (rename)\nAPNA\n COLLEGE\n\n--- Page 39 ---\nADD Column\nRENAME Table\nDROP Column\nMODIFY Column \nCHANGE Column (rename)\nAPNA\n COLLEGE\n\n--- Page 40 ---\nTable related Queries\nTruncate (to delete table's data)\nTRUNCATE TABLE table_name ;\nAPNA\n COLLEGE\n\n--- Page 41 ---\nJoins in SQL\nJoin is used to combine rows from two or more tables, based on a related column between them.\nAPNA\n COLLEGE\n\n--- Page 42 ---\nTypes of Joins\nInner Join Left Join Right Join Full Join\nOuter Joins\nAPNA\nCOLLEGE\n\n--- Page 43 ---\nInner Join\nReturns records that have matching values in both tables\nSyntax\nSELECT column(s) \nFROM tableA \nINNER JOIN tableB \nO N tableA.col_name = tableB.col_name; \nAPNA\nCOLLEGE\n\n--- Page 44 ---\nExample\nSELECT * \nFROM student \nINNER JOIN course \nO N student.student_id = course.student_id; \nstudent course\nResult\nInner Join\nAPNA\nCOLLEGE\n\n--- Page 45 ---\nLeft Join\nReturns all records from the left table, and the matched records from\nthe right table\nSyntax\nSELECT column(s) \nFROM tableA \nLEFT JOIN tableB \nO N tableA.col_name = tableB.col_name; \nAPNA\nCOLLEGE\n\n--- Page 46 ---\nLeft Join\nExample\nSELECT * \nFROM student as s \nLEFT JOIN course as c\nO N s.student_id = c.student_id; \nstudent course\nResult\nAPNA\nCOLLEGE\n\n--- Page 47 ---\nRight Join\nReturns all records from the right table, and the matched records\nfrom the left table\nSyntax\nSELECT column(s) \nFROM tableA \nRIGHT JOIN tableB \nO N tableA.col_name = tableB.col_name; \nAPNA\nCOLLEGE\n\n--- Page 48 ---\nRight Join\nExample\nSELECT * \nFROM student as s \nRIGHT JOIN course as c\nO N s.student_id = c.student_id; \nstudent course\nResult\nAPNA\nCOLLEGE\n\n--- Page 49 ---\nFull Join\nReturns all records when there is a match in either left or right table\nSyntax in MySQL\nLEFT JOIN\nUNION\nRIGHT JOIN\nAPNA\nCOLLEGE\n\n--- Page 50 ---\nFull Join\nExample\nstudent\ncourse\nResult\nAPNA\nCOLLEGE\n\n--- Page 51 ---\nWrite SQL commands to display the right exclusive join : Qs:\nThink & Ans\nRight Exclusive JoinLeft Exclusive Join\nAPNA\nCOLLEGE\n\n--- Page 52 ---\nSelf Join\nIt is a regular join but the table is joined with itself.\nSyntax \nSELECT column(s) \nFROM table as a \nJOIN table as b \nO N a.col_name = b.col_name; \nAPNA\nCOLLEGE\n\n--- Page 53 ---\nSelf Join\nExample\nResult\nEmployee\nAPNA\nCOLLEGE\n\n--- Page 54 ---\nUnion\nIt is used to combine the result-set of two or more SELECT statements.\nGives UNIQUE records.\nSyntax \nSELECT column(s) FROM tableA  \nUNION \nSELECT column(s) FROM tableB  \nevery SELECT should have same no. of columns\ncolumns must have similar data types\ncolumns in every SELECT should be in same order\nTo use it : \nAPNA\nCOLLEGE\n\n--- Page 55 ---\nSQL Sub Queries\nA Subquery or Inner query or a Nested query is a query within another SQL query.\nQuery\nSub Query\nIt involves 2 select statements.\nSyntax \nSELECT column(s)\nFROM table_name \nWHERE col_name operator\n( subquery );\nAPNA\n COLLEGE\n\n--- Page 56 ---\nSQL Sub Queries\nExample\nGet names of all students who scored more than class average.\nStep 1. Find the avg of class\nStep 2. Find the names of students with marks > avg\nAPNA\n COLLEGE\n\n--- Page 57 ---\nSQL Sub Queries\nExample\nFind the names of all students with even roll numbers.\nStep 1. Find the even roll numbers\nStep 2. Find the names of students with even roll no\nAPNA\n COLLEGE\n\n--- Page 58 ---\nSQL Sub Queries\nExample with FROM\nFind the max marks from the students of Delhi\nStep 1. Find the students of Mumbai\nStep 2. Find their max marks using the sublist in step 1\nAPNA\n COLLEGE\n\n--- Page 59 ---\nMySQL Views\nA view is a virtual table based on the result-set of an SQL statement.\n*A view always shows up-to-date data. The\ndatabase engine recreates the view, every time a\nuser queries it.\nAPNA\n COLLEGE",
+    "questions": [
+      {
+        "question_id": 1,
+        "question": "What does SQL stand for?",
+        "options": {
+          "A": "Structured Query Language",
+          "B": "Simple Query Language",
+          "C": "Standard Query List",
+          "D": "System Query Logic"
+        },
+        "correct_answer": "A",
+        "explanation": "The document defines SQL as \"Structured Query Language\" used to interact with relational databases.",
+        "topic": "Basics of SQL"
+      },
+      {
+        "question_id": 2,
+        "question": "Which of the following is NOT a DML command?",
+        "options": {
+          "A": "SELECT",
+          "B": "INSERT",
+          "C": "UPDATE",
+          "D": "CREATE"
+        },
+        "correct_answer": "D",
+        "explanation": "According to the Types of SQL Commands page, DML includes SELECT, INSERT, UPDATE, DELETE. CREATE belongs to DDL.",
+        "topic": "Types of SQL Commands"
+      },
+      {
+        "question_id": 3,
+        "question": "In MySQL, which datatype definition represents an unsigned tiny integer?",
+        "options": {
+          "A": "TINYINT (-128 to 127)",
+          "B": "TINYINT UNSIGNED (0 to 255)",
+          "C": "SMALLINT UNSIGNED",
+          "D": "BIGINT"
+        },
+        "correct_answer": "B",
+        "explanation": "The SQL Datatypes page lists \"TINYINT UNSIGNED (0 to 255)\" as the unsigned variant of TINYINT.",
+        "topic": "SQL Datatypes"
+      },
+      {
+        "question_id": 4,
+        "question": "Which constraint ensures that a column cannot contain NULL values and must be unique across the table?",
+        "options": {
+          "A": "NOT NULL",
+          "B": "UNIQUE",
+          "C": "PRIMARY KEY",
+          "D": "FOREIGN KEY"
+        },
+        "correct_answer": "C",
+        "explanation": "The Constraints section states that a PRIMARY KEY column is unique and cannot be NULL.",
+        "topic": "Constraints and Keys"
+      },
+      {
+        "question_id": 5,
+        "question": "Which clause is used to limit the number of rows returned by a SELECT statement?",
+        "options": {
+          "A": "WHERE",
+          "B": "LIMIT",
+          "C": "HAVING",
+          "D": "ORDER BY"
+        },
+        "correct_answer": "B",
+        "explanation": "Page 27 describes the LIMIT clause as setting an upper limit on the number of rows returned.",
+        "topic": "Limit Clause"
+      },
+      {
+        "question_id": 6,
+        "question": "Which join returns all rows from the left table and matching rows from the right table?",
+        "options": {
+          "A": "INNER JOIN",
+          "B": "LEFT JOIN",
+          "C": "RIGHT JOIN",
+          "D": "FULL JOIN"
+        },
+        "correct_answer": "B",
+        "explanation": "Page 45 defines LEFT JOIN as returning all records from the left table and the matched records from the right table.",
+        "topic": "Types of Joins"
+      },
+      {
+        "question_id": 7,
+        "question": "Which operator is used in a WHERE clause to test if a value lies within a range?",
+        "options": {
+          "A": "BETWEEN",
+          "B": "LIKE",
+          "C": "IN",
+          "D": "NOT"
+        },
+        "correct_answer": "A",
+        "explanation": "Page 26 lists BETWEEN as an operator that selects for a given range.",
+        "topic": "Operators in WHERE Clause"
+      },
+      {
+        "question_id": 8,
+        "question": "When using GROUP BY, which clause can be applied to filter groups based on an aggregate condition?",
+        "options": {
+          "A": "WHERE",
+          "B": "HAVING",
+          "C": "ORDER BY",
+          "D": "LIMIT"
+        },
+        "correct_answer": "B",
+        "explanation": "Pages 31 and 33 explain that HAVING applies conditions after grouping, similar to WHERE but for aggregated rows.",
+        "topic": "HAVING Clause"
+      },
+      {
+        "question_id": 9,
+        "question": "Which SQL statement creates a new database only if it does not already exist?",
+        "options": {
+          "A": "CREATE DATABASE db_name;",
+          "B": "CREATE DATABASE IF NOT EXISTS db_name;",
+          "C": "DROP DATABASE db_name;",
+          "D": "SHOW DATABASES;"
+        },
+        "correct_answer": "B",
+        "explanation": "Page 12 lists \"CREATE DATABASE IF NOT EXISTS db_name;\" as the command to create a database conditionally.",
+        "topic": "Database Related Queries"
+      },
+      {
+        "question_id": 10,
+        "question": "A view in MySQL is best described as:",
+        "options": {
+          "A": "A physical table storing data permanently",
+          "B": "A virtual table based on a SELECT statement",
+          "C": "A stored procedure that updates rows",
+          "D": "A temporary table that disappears after session"
+        },
+        "correct_answer": "B",
+        "explanation": "Page 59 defines a view as \"a virtual table based on the result-set of an SQL statement\" that always shows up\u2011to\u2011date data.",
+        "topic": "MySQL Views"
+      }
+    ]
+  }
+]
