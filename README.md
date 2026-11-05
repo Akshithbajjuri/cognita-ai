@@ -140,3 +140,4 @@ quiz/
 - **Missing API Key**: Informative warning prompting the teacher to supply their key in the sidebar or `.env`.
 - **Malformed AI Responses**: Rigorous regex/JSON parsing with structural validation ensuring exactly 4 options (A-D) and valid correct answers.
 - **Draft Protection**: Draft quizzes are strictly excluded from student views until explicitly approved and published by the teacher.
+# -cognita-ai-quiz-portal
